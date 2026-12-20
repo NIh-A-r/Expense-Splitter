@@ -1,27 +1,118 @@
-# Expense Splitter 
+# Expense Splitter
 
-A full-stack web app for splitting shared expenses in IIT-R hostel life—a clean, practical Splitwise made for your room, mess table, trip, or club event. Users can create groups, log expenses with equal, exact amount, or percentage splits, track live balances of who owes whom, and get a Settle-Up plan that minimizes the total number of payments needed.
+A full-stack expense management application designed to simplify shared expenses among friends, hostel roommates, trips, clubs and other groups.
 
+The application allows users to create groups, record shared expenses, split bills using different methods, track individual balances and settle debts with the minimum number of transactions.
 
-## Tech Stack
+# Technology Stack
+
 - **Frontend:** React (JavaScript)
-- **Backend:** Node.js, Express
+- **Backend:** Python, FastAPI
 - **Database:** MySQL
-- Or any other techstack that you may be comfortable with
+- **ORM:** SQLAlchemy
+- **Data Validation:** Pydantic
+- **API Testing:** Postman
+- **Version Control:** Git and GitHub
 
-## 4-Week Roadmap (Learn + Build)
-- **Week 1 — Web & Database Basics:** Learn the stack, design the 4 core tables (`users`, `groups`, `expenses`, `splits`), and build basic login/signup + creating a group saved to the database.
-- **Week 2 — Expense Tracking (Core MVP):** Build the "Add Expense" form supporting Equal, Exact, and Percentage splits (storing amounts in integer paise to avoid rounding errors), plus group expense history and edit/delete.
-- **Week 3 — Settle-Up Plan & UI:** Implement the Settle-Up logic that reduces group debts into the fewest possible transfers, add a "Record Settlement" button, and build a clean, mobile-friendly UI.
-- **Week 4 — Testing, Stretch & Demo:** Test with 3–4 friends on real hostel/trip bills, fix edge cases, deploy live, and record a 2-minute demo video. *(Optional stretch: UPI payment links or CSV export.)*
+# Features
 
-## How to Get Started & Contribute
-1. **Fork** this repository to your own GitHub account.
-2. Open an **initial Pull Request (PR) against `main`** containing just a `README.md` (with your brief plan/proposed approach—it doesn't need to be final yet).
-3. Once your initial PR is submitted, a separate branch named after your **GitHub username** will be created in this repository, and your PR will be redirected to that branch.
-4. For all subsequent work, submit PRs targeting **your own branch** (not `main`) with small, clear commits.
+# 1. Core Features
 
-## Deliverables
-- Deployed web app with user accounts, groups, and equal/exact/percentage splits
-- Working Settle-Up flow that minimizes payments and records settlements
-- Clean GitHub repository with `README.md`, short project notes (tools used, what broke, what you learned), and a 2-minute demo video
+- User registration and authentication.
+- Group creation and member management.
+- Add, edit and delete expenses.
+- Equal expense splitting.
+- Exact amount-based splitting.
+- Percentage-based splitting.
+- Automatic calculation of individual balances.
+- Debt simplification to minimise the number of settlement transactions.
+- Record and track settlements.
+
+# 2. Advanced Features
+
+- Multiple payers for a single expense.
+- Expense categorisation (food, travel, groceries, rent, etc.).
+- Receipt uploads and expense history.
+- Spending analytics and visual reports.
+- Recurring expenses.
+- Group roles and permissions.
+- Notifications for new expenses and settlements.
+
+# 3. Additional Functionalities
+
+- Item-wise bill splitting for shared food orders.
+- UPI payment link generation for settlements.
+- Automated settlement reminders.
+- Group spending limits and budget tracking.
+- Expense activity timeline for transparency and tracking changes.
+
+# Database Design
+
+The initial database design will include the following entities:
+
+- Users
+- Groups
+- Group Members
+- Expenses
+- Expense Splits
+- Settlements
+- Expense Categories
+- Notifications
+
+The database will use relational constraints and appropriate relationships to maintain data consistency.
+
+All monetary values will be stored as integer paise to avoid floating-point rounding errors.
+
+# Development Roadmap
+
+**Phase 1 – Foundation**
+
+- Project setup.
+- Database schema design.
+- User authentication.
+- Group creation and member management.
+
+**Phase 2 – Expense Management**
+
+- Expense creation, editing and deletion.
+- Equal, exact and percentage-based splitting.
+- Multiple payers.
+- Expense history.
+
+**Phase 3 – Balance and Settlement**
+
+- Automatic balance calculation.
+- Debt simplification algorithm.
+- Settlement recording and tracking.
+
+**Phase 4 – Advanced Features**
+
+- Receipt scanning.
+- Expense categorisation.
+- Spending analytics.
+- Recurring expenses.
+- Notifications and reminders.
+- Group budgets.
+- Item-wise bill splitting.
+
+**Phase 5 – Frontend Integration**
+
+- Responsive React interface.
+- Backend API integration.
+- User-friendly dashboards.
+
+**Phase 6 – Testing and Deployment**
+
+- API testing.
+- Database validation.
+- Edge-case handling.
+- Deployment and documentation.
+
+# Project Goals
+
+- Build a reliable and scalable expense management application.
+- Maintain data consistency through proper database design.
+- Develop modular and maintainable backend architecture.
+- Provide an intuitive user experience.
+- Implement efficient expense splitting and settlement algorithms.
+
